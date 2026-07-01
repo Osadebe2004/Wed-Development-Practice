@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition, Transform and Animation</title>
+    <style>
+        .container{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            transition-property: width height; 
+            transition-duration: 2s;
+            transition-delay: 1s;
+            transition-timing-function: ease-in;
+        }
+        .container:hover{
+            width: 300px;
+            height: 300px;
+        }
+
+        .container2{
+            width: 50%;
+            height: 400px;
+            background-color: black;
+            color: white;
+            transition: background-color 2s, color 4s;
+        }
+        .container2:hover{
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- CSS Transition allows you to change property values smoothly over given period of time or duration. 
+     
+    To create a css transition, effect, you must speecify the css property you want to ad a transition to, and the duration of the transition
+    
+    Transition is the shorthand for css transitions property
+    
+    while the css transitions property are listed below
+    
+    1. transtion property
+    2. transition-duration
+    3. transition-timing-function: at what frequency do you want it to occur
+    4. transition-delay
+    
+    CSS Animations allows you to changes the keyframs of an element -->
+
+    <!-- CSS TRANSITIONS -->
+     <div class="container">
+        <h1>CSS Transition Property</h1>
+        <p>Hover over the div element below to see transition effect1</p>
+     </div>
+
+     <div class="container2">
+        <h1>Another Transition</h1>
+     </div>
+</body>
+</html>

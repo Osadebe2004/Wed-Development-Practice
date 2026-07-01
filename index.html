@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="css/index.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ole&family=Playwrite+AU+VIC+Guides&display=swap" rel="stylesheet"></head>
+<body>
+    <div class="menubox" id="menuBox">
+        <button id="cancel">x</button>
+        <nav>
+            <ul>
+            <li><a href="#home">Home <i class="fa fa-home"></i></a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#home">Skills</a></li>
+            <li><a href="#home">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+   <header>
+    <div id="box1">
+    <div id="logo">mylogo</div>  
+    <button style="color: white; font-size: 32px; background-color: transparent;
+    border: 0px;margin-right: 5%;" class="menu" id="menu">&#9776;</button>
+    <nav>
+        <ul>
+            <li><a href="#home">Home <i class="fa fa-home"></i></a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#home">Skills</a></li>
+            <li><a href="#home">Contact</a></li>
+        </ul>
+    </nav> 
+    </div>
+    <div class="image">
+        <img src="black_hat.png">
+    </div>
+   </header>
+   <section class="hero">
+    <div class="hero_img">
+        <img src="myimage.png">
+        </div>
+        
+        <div class="hero_txt">
+          <h2>I am a Professional Web Developer!</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae fugiat distinctio accusamus, aliquid exercitationem nesciunt impedit, nobis eveniet quibusdam provident excepturi. Quia, fuga sint a sed nam unde corporis fugiat inventore voluptatum qui incidunt perferendis numquam consequatur, ducimus aliquid dignissimos tenetur et eaque porro repellat quaerat cumque quidem. Eos, ratione!</p>
+        </div>
+   </section> 
+   <section class="cards-container">
+    <h2>My Skills</h2>
+    <div class="cards-box">
+    <div class="cards">
+        <div class="foreground"></div>
+            <h4>Frontend</h4>
+            <img src="frontend.jpg">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus qui et dolor vero? Iure magni eligendi iste praesentium id dicta.</p>
+    </div>
+    <div class="cards">
+        <div class="foreground"></div>
+            <h4>Frontend</h4>
+            <img src="frontend.jpg">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus qui et dolor vero? Iure magni eligendi iste praesentium id dicta.</p>
+    </div>
+    <div class="cards">
+        <div class="foreground"></div>
+            <h4>Frontend</h4>
+            <img src="frontend.jpg">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus qui et dolor vero? Iure magni eligendi iste praesentium id dicta.</p>
+    </div>
+    </div>
+   </section>
+   <section class="form">
+    <form>
+       <input type="text" placeholder="Enter Your Name"/><br>
+       <input type="email" placeholder="Enter Your Email"/><br>
+       <input type="text" placeholder="Enter Your Phone Number"><br/>
+        <textarea>Send Me a Message...</textarea>
+        <input type="submit" name="submit" value="Submit">
+        </form>
+    </section>
+    <footer>
+        <div class="block1">
+        <img src="black_hat.png" class="footer_img">
+        <div class="links">
+            <h3>Abouts <i class="fa fa-user-circle"></i></h3>
+            <ul>
+                <li><a href=""><i class="fa fa-user-o"></i> About Me</a></li>
+                <li><a href=""><i class="fa fa-wrench"></i> My Services</a></li>
+                <li><a href=""><i class="fa fa-cogs"></i> My Skills</a></li>
+                <li><a href=""><i class="fa fa-cloud-download"></i> Download My CV</a></li>
+            </ul>
+        </div>
+        <div class="contacts">
+            <h3>My Contacts <i class="fa fa-address-book"></i></h3>
+            <ul>
+                <li><i class="fa fa-envelope"></i> Email: drey@gmail.com</li>
+                <li><i class="fa fa-phone-square"></i> Phone Number:-08117157029</li>
+                <li><i class="fa fa-map-marker"></i> Address: 225,Awolowo Way, Ikeja,Lagos.</li>
+            </ul>
+        </div>
+
+        <div class="socials">
+            <h3>Socials <i class="fa fa-comments"></i></h3>
+            <span><a href=""><i class="fa fa-facebook-official"></i> Drey</a></span>
+            <span><a href=""><i class="fa fa-instagram"></i> Drey</a></span>
+            <span><a href=""><i class="fa fa-linkedin-square"></i> Drey</a></span>
+            <span><a href=""><i class="fa fa-github"></i> Drey</a></span>
+            <span><a href=""><i class="fa fa-whatsapp"></i>+2348117157029</a></span>
+        </div>
+        </div>
+        <div class="block2">
+            <div class="lnks">
+            <a href="">Privacy Policy</a>
+            <a href="">Sitemap</a>
+            <a href="">Advertise With Us</a>
+            </div>
+            <p>Drey &#169; 2026 All Right Reserved.</p>
+        </div>
+    </footer>
+
+
+<script>
+let menu = document.getElementById("menu");
+let menuBox = document.getElementById("menuBox");
+let cancel = document.getElementById('cancel');
+
+menu.addEventListener('click',()=>{
+       menuBox.style.display = 'block';
+});
+
+
+cancel.addEventListener('click',()=>{
+      menuBox.style.display = 'none';
+});
+</script>
+</body>
+</html>

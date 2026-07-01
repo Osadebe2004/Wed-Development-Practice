@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform</title>
+    <style>
+        .translateBox{
+            width: 200px;
+            height: 300px;
+           transition: transform 3s;
+            background-color: blue;
+        }
+        .translateBox:hover{
+           transform: translate(100px,150px);  
+        }
+        .rotateElement{
+            background-color: red;
+               width:200px;
+                  height:150px;
+                    margin-left: 30%;
+            margin-top: 30px;
+          transition: transform 3s;
+        }
+        .rotateElement:hover{
+            transform: rotate(20deg);
+        }
+        .scaledElem{
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+            margin-top: 30px;
+            margin-left: 30px;
+            transition: transform 3s;
+        }
+        .scaledElem:hover{
+            transform: scale(0.5,3); /*scaleX() scaleY()*/
+        }
+        .skewedElement{
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            transition: transform 3s;
+            margin-left: 15%;
+            margin-top: 30px;
+        }
+        .skewedElement:hover{
+            transform: skew(20deg,20deg)
+        }
+        .matrixBox{
+            width: 200px;
+            height: 200px;
+            translate: transform 3s;
+            background-color: yellow;
+            margin-top: 30px;
+            margin-left: 30px;
+        }
+        .matrixBox:hover{
+            transform: matrix(2,-0.3,0,1,0,0);
+        }
+    </style>
+</head>
+<body>
+    <!--CSS Transform provides properties which are applicable to 20 or 3D transformation of an element. It allows rotation, scaling, moving and skewing of an element.
+    
+    With Transform Properties we can use the following 2D transformation functions:-
+    
+    1. translate()
+    2. rotate()
+    3. scaleX()
+    4. scaleY()
+    5. skewX()
+    6. skewY()
+    7. matrix()-->
+
+    <!-- translate() function-->
+     <!--The translate() function is used to move an element from it's current position to the prameters given for the X and Y axis-->
+
+     <div class="translateBox">
+    Transform Element
+     </div>
+
+     <!--Rotate() function-->
+     <!--The rotate() function rotates an element clockwise or counter-clockwise according to a given degree-->
+
+     <div class="rotateElement">
+     rotatebox
+     </div>
+     <!--The scale() finction increases or decreases the size of an element (according to the parameter given for the width and height).
+     
+     -->
+     <div class="scaledElem">
+        Scale Element...
+     </div>
+    <!--The skew() function skews an element along the X-axis or Y-axis by the given angle.-->
+    <div class="skewedElement">
+        SkewElement
+    </div>
+    <!--The matrix() function-->
+    <!--The matrix function is used to combine all the 2d transform functions into one.
+    
+    The parameter added into the matrix functions are listed below scaleX(), scaleY(), skewY(), translateX(), translateY()-->
+
+    <div class="matrixBox">
+      matrix
+    </div>
+</body>
+</html>

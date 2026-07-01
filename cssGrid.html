@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cssGridtemplate</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-areas: 'header header header header header'
+                                  'menu  menu';
+                                /* ' menu menu content content content';
+                                grid-template-rows: repeat(6,1fr);
+                                grid-template-columns: 100%; */
+            padding: 10px;
+             gap: 10px 10px;  
+             width: 100vh;
+             height: 100vh;
+        }
+        .container div{
+            background-color: purple;
+            color: white;
+            
+           
+           
+        }
+        .container div :nth-child(1){
+            grid-area: menu;
+            background-color: red;
+            order: 2;
+             height:150px;
+        }
+        .container .item1{
+            grid-area: header;
+            background-color: lightblue;
+            height: 200px;
+        }
+        .container .item2{
+            grid-area: menu;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+         <div>1</div>
+         <div>2</div>
+         <div>3</div>
+         <div>4</div>
+         <div>5</div>
+         <div>6</div>
+         </div>
+</body>
+</html>

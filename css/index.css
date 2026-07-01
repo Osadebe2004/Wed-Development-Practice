@@ -1,0 +1,426 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+}
+
+header{
+    background: linear-gradient(black,rgb(81, 81, 81));
+}
+
+#logo{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    font-family: "Playwrite AU VIC Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-left: 10%;
+}
+
+#box1{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+nav{
+    float: right;
+    margin-right: 10%;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    height: 100%;
+}
+
+li{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+li>a{
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.image{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.image img{
+    max-width: 100%;
+    height: auto;
+}
+
+.hero{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.hero_img{
+    position: relative;
+    top: -60px;
+}
+
+.hero_img img{
+    max-width: 100%;
+    height: auto;
+}
+
+.hero_txt h2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(37, 37, 37);
+    word-spacing: 0.6em;
+}
+
+.hero_txt p{
+    width: 70%;
+    text-align: left;
+    margin-top: 25px;
+    line-height: 1.5em;
+}
+
+.cards-container{
+    width: 100%;
+    background-color: white;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.cards-container h2{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cards-container .cards-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.cards-container .cards{
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px grey;
+    height: 310px;
+    position: relative;
+}
+
+.cards h4{
+    text-align: center;
+    color: rgb(34, 34, 34);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 10px 0;
+}
+
+.cards img{
+    width: 95%;
+    height: 200px;
+    margin-left: 2.5%;
+}
+
+.cards p{
+    text-align: center;
+    font-size: 0.9em;
+    color: black;
+}
+
+.foreground{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+    border-radius: 10px;
+    height: 310px;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.foreground:hover{
+    display: none;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+form{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+input{
+    width: 55%;
+    height: 38px;
+    box-shadow: 2px 4px 6px grey;
+    border: 0;
+    padding: 8px;
+}
+
+textarea{
+    width: 55%;
+    border: 0;
+    height: 300px;
+    box-shadow: 2px 4px 6px grey;
+    padding: 8px;
+}
+
+input[type="submit"]{
+    background-color: rgb(34,34,34);
+    color: honeydew;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+footer{
+    width: 100%;
+    background: linear-gradient(black,rgb(81,81,81));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 200px;
+}
+
+footer .block1{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer .block2{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 7px;
+}
+
+.block2 .lnks a,
+.block2 p{
+    text-decoration: none;
+    color: rgb(190,190,190);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+input,textarea{
+    width: 95%;
+} 
+
+textarea{
+    height: 300px;
+}
+footer img.footer_img{
+    width: 200px;
+    height: 160px;
+}
+
+footer h3{
+    color: rgb(190,190,190);
+}
+
+footer ul{
+    list-style-type: none;
+}
+
+footer ul li{
+    color: rgb(190,190,190);
+    margin: 6px 0;
+}
+
+footer .links li>a{
+    color: rgb(190,190,190);
+}
+
+footer .socials{
+    display: flex;
+    flex-direction: column;
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+footer .socials a{
+    color: rgb(190,190,190);
+    text-decoration: none;
+}
+
+header .menu{
+        display: none;
+}
+.menubox{
+    display: none;
+}
+
+@media screen and (min-width: 320px) and (max-width: 760px){
+    header{
+        width: 100%;  
+        display: flex;
+        align-items: center;  
+        flex-direction: column;
+        background-color: red;
+    }
+     #logo{
+         width: 90%;
+         margin-left: 5%;
+         display: flex; 
+         justify-content: center;
+         align-items: center;
+         margin-top: 30px;
+     }
+    header img{
+        width: 300px;
+        height: 200px;
+    }
+    header nav{
+        display: none;
+    }
+    .hero{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .hero_img img{
+         max-width : 95%;
+        z-index: -5;
+        height: 300px;
+    }
+    .hero_txt{
+        /* position: relative; */
+        margin-top: -290px;
+        z-index: 5;
+        width: 90%;
+        display: flex; 
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        background-color: rgb(0,0,0,0.7);
+        padding: 40px 0px 30px 0px;
+    }
+    .hero_txt h2{
+        font-size: 0.9em;
+         word-spacing: 0.2em;
+         text-transform: capitalize;
+         width: 70%;
+         text-align: center;
+         color: rgb(198, 198, 198);
+
+    }
+    .hero_txt p{
+        font-size: 0.7em;
+        text-align: center;
+        color: rgb(206, 206, 206);
+    }
+    footer .block1{
+               display: flex;
+               flex-direction: column;
+               justify-content: center; 
+               align-items: center;
+            }
+            footer .block1 .contacts{
+                margin-left: 30%;
+            }
+          footer .block1 .contacts ul{
+                height: 160px;
+                width: 80%;
+          }   
+         .block1 .contacts h3, .block1 .contacts li>a{
+            font-size: 0.9em;
+
+         }
+            
+    .block1 .links, .block1 .contact, .block1 .socials{
+         font-size: 0.9em;
+         margin-bottom: 20px;
+    }
+    footer .block2{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    } 
+    .block2 a, .block2 p{
+        font-size: 0.9em;
+    }
+    header .menu{
+        display: block;
+    }
+    .menubox{
+        width: 50vw;
+        height: 100vh;
+        background-color: rgb(34, 34, 34);
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        z-index: 100;
+    }
+    .menubox button{
+         background-color: transparent;
+         color: white;
+         font-size: 1.5em;
+         width: 80px;
+         height: 70px;
+         border: 0px;
+         margin-left: 5%;
+    }
+    .menubox nav{
+        width: 100%;
+         display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 100px;
+    } 
+    .menubox ul{
+        width: 100%;
+        list-style-type: none;
+        height: inherit;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .menubox li{
+        text-align: center;
+        margin: 20px 0px 20px 0px;
+    }
+    .menubox li>a{
+        color: white;
+        font-size: 1.2em;
+        margin: 15px 0px 15px 0px;
+    }
+
+}

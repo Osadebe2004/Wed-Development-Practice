@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS FILTER</title>
+    <style>
+        img{
+            width: 300px;
+            height: 230px;
+            margin: 0px 30px 0px 30px;
+        }
+        img.blur{
+            filter: blur(2px) 
+        }
+        img.bright{
+            filter: brightness(50%); /*below 100% to be more darker*/
+        }
+        img.contrast{
+            filter:contrast(50%)
+        }
+        img.drop-shadow{
+            filter: drop-shadow(8px 8px 10px gray);
+        }
+        img.grayscale{
+            filter: grayscale(100%);
+        }
+        img.hue-rotate{
+            filter: hue-rotate(-90deg);
+        }
+        img.invert{
+            filter: invert(60%);
+        }
+        img.opacity{
+            filter: opacity(50%);
+        }
+        img.saturate{
+            filter: saturate(200%);
+        }
+        img.sepia{
+            filter: sepia(100%);
+        }
+        img.sepia{
+            filter:blur(2px) saturate(100%) ;
+        }
+        img.sepia2{
+           
+           filter: blur(2px);
+           transition: 5s;
+
+        }
+        .sepia2:hover{
+             transform:translateY(-20px) scale(1.05) rotate(5deg);
+        }
+    </style>
+</head>
+<body>
+    <!-- CSS FILTER -->
+     <!--CSS Filter is the css property used to add visual effects(like blur, and saturation) to elements-->
+     <!--Within the filter property, you can apply the following functions:-
+     1. blur()
+     2. brightness()
+     3. contrast()
+     4. drop-shadow()
+     5. grayscale()
+     6. hue-rotate()
+     7. invert()
+     8. opacity()
+     9. saturate()
+     10. sepia()
+     -->
+
+        <div class="container">
+            <img src="banner_img7.png">
+            <img src="banner_img7.png" class="blur">
+             <img src="banner_img7.png" class="bright">
+              <img src="banner_img7.png" class="contrast">
+              <img src="banner_img7.png" class="drop-shadow">
+              <img src="banner_img7.png" class="grayscale">
+               <img src="banner_img7.png" class="hue-rotate">
+             <img src="banner_img7.png" class="invert">
+             <img src="banner_img7.png" class="opacity">
+              <img src="banner_img7.png" class="saturate">
+              <img src="banner_img7.png" class="sepia">
+              <img src="banner_img7.png" class="sepia2">
+        </div>
